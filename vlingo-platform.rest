@@ -17,7 +17,8 @@ Use the open source (OSS) vlingo/platform to achieve the simplification of distr
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/Platform-Object@3x-of.jpg
  :alt: vlingo/platform components
- :scale: 50
+ :height: 317
+ :width: 310
 
 Built on vlingo/actors
 ----------------------
@@ -26,7 +27,8 @@ In 1973, Dr. Carl Hewitt and his colleagues formulated the Actor Model. In recen
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/Actors-Object@3x-o.jpg
  :alt: vlingo/actors
- :scale: 50
+ :height: 259
+ :width: 378
 
 The vlingo/actors toolkit is an implementation of the Actor Model. The ideas behind the Actor Model are powerful, and the vlingo/actors toolkit elegantly implements the concepts behind it with simplicity. The vlingo/actors toolkit is type safe by design, and services use it by defining and implementing domain-specific interfaces as actors. This box shows how actors work and what they do.
 
@@ -65,7 +67,8 @@ As objects are typically used, software developers have become accustomed, even 
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/blocking-Object@3x-of.jpg
  :alt: Blocking objects
- :scale: 50
+ :height: 165
+ :width: 420
 
 When the Sender actor wants another actor to provide a service, it sends that actor a message. The message is sent to the Receiver actor and handled asynchronously when a thread is available. The Sender is not blocked, but continues moving forward with its current activities, and when those complete, it returns from its own message handling. As a result the thread previously used by the Sender is now available for another actor. This achieves maximum efficiency across all actors in your service instance. The more cores that are available, the greater the overall throughput.
 
@@ -73,7 +76,8 @@ With vlingo/actors, type-safe messages are the fundamental building block, not a
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/message-drivenObject@3x-o.jpg
  :alt: Type-safe actor messaging
- :scale: 50
+ :height: 216
+ :width: 422
 
 There is far too much complexity in the software industry. The overarching vision for the vlingo/platform puts extreme emphasis on simplicity. In a few moments you can download the platform components through your build definition, with the whole platform fully conﬁgured for common use cases. You can be productive within minutes, rather than the typical untold number of weeks or months. Try it!
 
@@ -88,7 +92,8 @@ In addition to scalable fault-tolerance, the vlingo/cluster also provides cluste
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/service-cluster-Object@3x-o.jpg
  :alt: Clustering on the vlingo/platform
- :scale: 50
+ :height: 272
+ :width: 412
 
 Referring to the cluster diagram, if one of the three nodes is lost, the cluster will still maintain a quorum and remain healthy. However, if two nodes are lost and only one node remains in a running state, the quorum is lost and the cluster is considered unhealthy. In that case the one remaining node will enter an idle state and await one or more of the other nodes to return to active operation. When that occurs, the cluster will again constitute a quorum and reach a healthy state. Although many service/application clusters will require only three nodes for optimal use, clusters can support far more than three nodes. Yet, because of the performance and efﬁciencies of our platform, you may rarely need many nodes. Even a 9-node, 21-node, or 49-node cluster may be considered quite large due to our efﬁciency standards.
 
@@ -99,7 +104,8 @@ The vlingo/http component supports reactive, scalable, and resilient HTTP server
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/service-REST-Object@3x-o.jpg
  :alt: Reactive REST
- :scale: 50
+ :height: 353
+ :width: 368
 
 Although this does not suggest that your services should be primarily REST-based, it is quite common for user interfaces and even distribution of event streams to be based on REST. The vlingo/http component can get you there rapidly and with great simplicity. One glance at the REST request mappings to Java objects is all it takes to understand this.
 
@@ -150,7 +156,8 @@ The vlingo/directory component supports service registration and discovery. When
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/Vlingo-directory-Object@3x-o.jpg
  :alt: Service registration and discovery
- :scale: 50
+ :height: 310
+ :width: 360
 
 As a result, other Bounded Contexts will discover the services that they must collaborate with. This happens when the vlingo/directory broadcasts the registration details, including hosts and ports, around the enterprise.
 
@@ -161,7 +168,8 @@ The vlingo/auth service provides security for the various components of the vlin
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/Auth-Object@3x-o.jpg
  :alt: Authentication and authorization
- :scale: 50
+ :height: 257
+ :width: 409
 
 It supports the following authentication and authorization concepts: Tenants, Users with Proﬁles, Groups, Roles with Permissions and Constraints. The vlingo/auth service may also be used by any service/application that you create, but it is not a requirement that your organization adopt it as your security standard.
 
