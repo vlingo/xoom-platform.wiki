@@ -12,7 +12,7 @@ These legacy monoliths have generated profit for decades. Yet, the gradual myria
 
 Use the open source (OSS) vlingo/platform to achieve the simplification of distributed, concurrent, reactive, event-driven, and microservices architectures. Along with Domain-Driven Design, this is the crossroads where business strategy and modern technology meet. This means that the vlingo/platform doesn’t get in your way as you build your Bounded Context with its Ubiquitous Language. Rather, the vlingo/platform facilitates the explicit and fluent linguistic expressions of your core business models. Together with simplified multi-core enablement, your teams are supplied with a powerful toolbox full of versatile components supporting innovation.
 
-![vlingo/platform components](https://vlingo.io/wp-content/uploads/2018/06/Platform-Object@3x-of.jpg) <!-- .element height="50%" width="50%" -->
+::image https://vlingo.io/wp-content/uploads/2018/06/Platform-Object@3x-of.jpg :alt: vlingo/platform components :scale: 50%
 
 ## Built on vlingo/actors
 
