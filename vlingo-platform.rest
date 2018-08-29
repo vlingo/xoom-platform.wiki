@@ -30,14 +30,21 @@ In 1973, Dr. Carl Hewitt and his colleagues formulated the Actor Model. In recen
 
 The vlingo/actors toolkit is an implementation of the Actor Model. The ideas behind the Actor Model are powerful, and the vlingo/actors toolkit elegantly implements the concepts behind it with simplicity. The vlingo/actors toolkit is type safe by design, and services use it by defining and implementing domain-specific interfaces as actors. This box shows how actors work and what they do.
 
++----------------------------------+
 | How actors work and what they do |
-|----------------------------------|
++==================================+
 | An actor receives messages in its mailbox, and processes one message at a time when a thread is available. |
++----------------------------------+
 | Fundamentally, actors are non-blocking and share none of their mutable state with the outside, not even with other actors. |
++----------------------------------+
 | Actors use available threads, and you can’t run more threads simultaneously than there are available cores. |
++----------------------------------+
 | The basic unit of computation is expressed through actors. Actors send and receive messages asynchronously. |
++----------------------------------+
 | As objects create other objects, actors can create other actors. |
++----------------------------------+
 | Each actor can designate the behavior it will exhibit for the next message it receives. With vlingo/actors this can be accomplished by actors implementing multiple type-safe domain-specific interfaces. |
++----------------------------------+
 
 As objects are typically used, software developers have become accustomed, even addicted, to the blocking paradigm. In the blocking diagram a Client object invokes a method on a Server object. This is an in-process (in-VM) invocation, not a remote client and a remote server. The point is, when a method invocation occurs, the Client is blocked until the Server returns from the method invocation. This means that the Client can perform no additional operations while the Server is handling its request. In contrast, the Actor Model works differently as is shown in the message-driven diagram.
 
