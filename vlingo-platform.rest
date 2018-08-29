@@ -14,7 +14,7 @@ Use the open source (OSS) vlingo/platform to achieve the simplification of distr
 
 .. image:: https://vlingo.io/wp-content/uploads/2018/06/Platform-Object@3x-of.jpg
  :alt: vlingo/platform components
- :scale: 50%
+ :scale: 50 %
 
 ## Built on vlingo/actors
 
