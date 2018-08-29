@@ -30,11 +30,14 @@ In 1973, Dr. Carl Hewitt and his colleagues formulated the Actor Model. In recen
 
 The vlingo/actors toolkit is an implementation of the Actor Model. The ideas behind the Actor Model are powerful, and the vlingo/actors toolkit elegantly implements the concepts behind it with simplicity. The vlingo/actors toolkit is type safe by design, and services use it by defining and implementing domain-specific interfaces as actors. This box shows how actors work and what they do.
 
-+----------------------------------+
-| How actors work and what they do |
-+==================================+
-| An actor receives messages in its mailbox, and processes one message at a time when a thread is available. |
-+----------------------------------+
++---------------------------------------+
+| How actors work and what they do      |
++=======================================+
+| An actor receives messages in its     |
+| mailbox, and processes one message    |
+| at a time when a thread is available. |
++---------------------------------------+
+
 | Fundamentally, actors are non-blocking and share none of their mutable state with the outside, not even with other actors. |
 +----------------------------------+
 | Actors use available threads, and you can’t run more threads simultaneously than there are available cores. |
