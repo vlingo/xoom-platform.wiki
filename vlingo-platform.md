@@ -12,7 +12,7 @@ These legacy monoliths have generated profit for decades. Yet, the gradual myria
 
 Use the open source (OSS) vlingo/platform to achieve the simplification of distributed, concurrent, reactive, event-driven, and microservices architectures. Along with Domain-Driven Design, this is the crossroads where business strategy and modern technology meet. This means that the vlingo/platform doesn’t get in your way as you build your Bounded Context with its Ubiquitous Language. Rather, the vlingo/platform facilitates the explicit and fluent linguistic expressions of your core business models. Together with simplified multi-core enablement, your teams are supplied with a powerful toolbox full of versatile components supporting innovation.
 
-## Built On vlingo/actors
+## Built on vlingo/actors
 
 In 1973, Dr. Carl Hewitt and his colleagues formulated the Actor Model. In recent years, the inventor of object orientation, Alan Kay, has stated that the Actor Model retained more of what he thought were the important object ideas. So, when you think of the Actor Model, think of objects done right.
 
@@ -102,3 +102,5 @@ As a result, other Bounded Contexts will discover the services that they must co
 The vlingo/auth service provides security for the various components of the vlingo/platform.
 
 It supports the following authentication and authorization concepts: Tenants, Users with Proﬁles, Groups, Roles with Permissions and Constraints. The vlingo/auth service may also be used by any service/application that you create, but it is not a requirement that your organization adopt it as your security standard.
+
+### There are more exciting platform components on the way, and they will be announced in the coming weeks, so stay tuned!
